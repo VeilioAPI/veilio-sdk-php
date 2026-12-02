@@ -1,0 +1,37 @@
+{
+  "name": "veilio/sdk",
+  "description": "Official Veilio SDK for PHP — data tokenization and cyber-resilience API client",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "veilio",
+    "tokenization",
+    "data-protection",
+    "privacy",
+    "security",
+    "api-client"
+  ],
+  "authors": [
+    {
+      "name": "Veilio",
+      "email": "support@veilio.xyz"
+    }
+  ],
+  "homepage": "https://veilio.fr/docs/documentation/getting-started/sdk-php",
+  "support": {
+    "docs": "https://veilio.fr/docs/documentation/getting-started/sdk-php",
+    "source": "https://github.com/VeilioAPI/veilio-sdk-php",
+    "issues": "https://github.com/VeilioAPI/veilio-sdk-php/issues"
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Veilio\\Sdk\\": "src/"
+    }
+  },
+  "minimum-stability": "stable"
+}
